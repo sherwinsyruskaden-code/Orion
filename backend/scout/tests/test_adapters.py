@@ -1,4 +1,4 @@
-"""Scout output must validate against the teammates' real schemas (imported, not copied)."""
+"""Scout output must validate against the real Battle and Village schemas (imported, not copied)."""
 import pytest
 
 from backend.scout.adapters import NotReadyForBattle, to_battle_confirmed_map, to_shared_scout_result

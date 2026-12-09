@@ -14,4 +14,4 @@ Nothing below is implemented from memory: where the pinned repo has the data, th
 | Clan Castle troops, traps, pets | n/a | Traps and Clan Castle troops are always shown as **uncertain**; pets are not modelled | Attack plans never rely on them. |
 
 ## What was deferred and why
-Storage caps, Blacksmith, equipment and magic items all belong to the Village planner (`backend/village/`, owned by Sudharsan): they need new snapshot fields, importer mapping by `dataId` and reviewer checks, and they touch files another teammate is editing. They are documented here instead of being changed in this pass. The data for all of them is already in the pinned repo; none of it needs to be invented.
+Storage caps, Blacksmith, equipment and magic items all belong to the Village planner (`backend/village/`, part of the Village module): they need new snapshot fields, importer mapping by `dataId` and reviewer checks, and they touch files that are being edited elsewhere. They are documented here instead of being changed in this pass. The data for all of them is already in the pinned repo; none of it needs to be invented.

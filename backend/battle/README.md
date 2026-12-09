@@ -1,4 +1,4 @@
-# backend/battle — Tactician, Critic, revision, live callouts (owner: Siddharth)
+# backend/battle — Tactician, Critic, revision, live callouts (owner: Sherwin)
 
 ## Integrate (Sherwin)
 ```python

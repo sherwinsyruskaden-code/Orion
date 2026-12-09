@@ -142,6 +142,6 @@ and expose the port. The deployed backend only needs to reach GroqCloud; develop
 
 ## Team and ownership
 
-Sherwin — screens, shared contracts, deployment, Scout · Siddharth — Battle Tactician, Critic, revision,
-callouts · Sudharsan — Village scheduling and Chief Reviewer. See [`backend/scout/README.md`](backend/scout/README.md)
+Built and maintained by Sherwin: screens, shared contracts, deployment, Scout, Battle (Tactician, Critic, revision,
+callouts) and Village scheduling with the Chief Reviewer. See [`backend/scout/README.md`](backend/scout/README.md)
 and [`backend/battle/README.md`](backend/battle/README.md) for module contracts and examples.

@@ -1,6 +1,6 @@
 """Pydantic contracts for the Battle workflow (Tactician, Critic, revision, live callouts).
 
-Owner: Siddharth (backend/battle). Sherwin registers the router and mirrors these in the frontend.
+Owner: Sherwin (backend/battle). The router is registered in the app and these contracts are mirrored in the frontend.
 
 Conventions
 - Boxes are normalized [x_min, y_min, x_max, y_max] in 0..1 relative to the original image.

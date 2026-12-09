@@ -1,4 +1,4 @@
-"""Convert Scout output into the teammates' existing contracts (their files stay untouched):
+"""Convert Scout output into the existing Battle and Village contracts (their files stay untouched):
 
 - shared `backend/contracts.py::ScoutResult`  {width, height, markers[{id, building_type, box, confidence}]}
 - battle `backend/battle/schemas.py::ConfirmedMap` {image_width, image_height, enemy_town_hall, map_version,

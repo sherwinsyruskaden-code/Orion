@@ -1,7 +1,7 @@
 """Regenerate backend/battle/fixtures/*.json.
 
 SAMPLE DATA ONLY. The map is an illustrative TH13 layout, not a real Scout detection, and the player state
-is a labeled sample (is_sample_data = true). Replace with Sherwin's real Scout JSON and Sudharsan's
+is a labeled sample (is_sample_data = true). Replace with real Scout JSON and a real
 village snapshot when those land.
 
 Run from the repo root:  python -m backend.battle.scripts.generate_fixtures

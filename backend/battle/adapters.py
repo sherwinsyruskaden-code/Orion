@@ -1,6 +1,6 @@
-"""Map battle output/input to and from Siva's shared contracts (backend/contracts.py).
+"""Map battle output/input to and from Sherwin's shared contracts (backend/contracts.py).
 
-Siva owns contracts.py; this module only converts. If the shared contract changes, update here.
+Sherwin owns contracts.py; this module only converts. If the shared contract changes, update here.
 """
 from __future__ import annotations
 
@@ -64,7 +64,7 @@ def _marker_type(label: str) -> MarkerType:
 
 
 def confirmed_map_from_scout(scout: ScoutResult, enemy_town_hall: int, map_version: int = 1) -> ConfirmedMap:
-    """Build the battle map from Siva's ScoutResult (after the player's corrections are applied)."""
+    """Build the battle map from Sherwin's ScoutResult (after the player's corrections are applied)."""
     return ConfirmedMap(
         image_width=scout.width,
         image_height=scout.height,

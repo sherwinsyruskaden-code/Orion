@@ -1,5 +1,7 @@
 # ORION — Clash of Clans AI War Room
 
+> A second opinion for your clan-war attacks: scan an enemy base, get an army, entry and funnel plan, then plan your upgrades around the war. Advice only; you make every move.
+
 **Assignment PS-AI-03 · Team War Room Wizards**
 
 ORION is one website with two screens and five specialized agents. **It is advice only.** The player makes every
@@ -50,7 +52,7 @@ React + Vite (SVG overlay)  ──►  FastAPI (backend/main.py, serves frontend
 Needs Python 3.11 and Node 22.12+ (we developed and tested locally on Python 3.10; the Docker image uses 3.11).
 
 ```sh
-git clone https://github.com/Siva402-ai/Orion.git && cd Orion
+git clone https://github.com/sherwinsyruskaden-code/Orion.git && cd Orion
 python -m venv .venv && . .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt                        # includes CPU torch and yolov5 for Scout
 python backend/scout/tools/download_weights.py         # YOLO weights, outside Git, SHA-256 checked
@@ -138,8 +140,8 @@ and expose the port. The deployed backend only needs to reach GroqCloud; develop
   [`nschmeller/clash-bases`](https://github.com/nschmeller/clash-bases) index (images belong to their sites).
 - Built with FastAPI, Pydantic, React, Vite, Tailwind CSS and PyTorch.
 
-## Team
+## Team and ownership
 
-Siva — screens, shared contracts, deployment · Sherwin — Scout · Siddharth — Battle Tactician, Critic, revision,
+Sherwin — screens, shared contracts, deployment, Scout · Siddharth — Battle Tactician, Critic, revision,
 callouts · Sudharsan — Village scheduling and Chief Reviewer. See [`backend/scout/README.md`](backend/scout/README.md)
 and [`backend/battle/README.md`](backend/battle/README.md) for module contracts and examples.

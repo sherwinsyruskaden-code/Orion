@@ -1,6 +1,6 @@
 """Pydantic contracts for the Battle workflow (Tactician, Critic, revision, live callouts).
 
-Owner: Siddharth (backend/battle). Siva registers the router and mirrors these in the frontend.
+Owner: Siddharth (backend/battle). Sherwin registers the router and mirrors these in the frontend.
 
 Conventions
 - Boxes are normalized [x_min, y_min, x_max, y_max] in 0..1 relative to the original image.
@@ -251,7 +251,7 @@ class PlanRequest(Strict):
     mode: Mode = "prep"
     confirmed_map: ConfirmedMap
     player: PlayerState
-    plan_version: int = Field(default=1, ge=1)  # Siva increments on any map/army/hero change
+    plan_version: int = Field(default=1, ge=1)  # Sherwin increments on any map/army/hero change
 
 
 class ReviewRequest(PlanRequest):

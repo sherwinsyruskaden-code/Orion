@@ -1,6 +1,6 @@
 # backend/battle — Tactician, Critic, revision, live callouts (owner: Siddharth)
 
-## Integrate (Siva)
+## Integrate (Sherwin)
 ```python
 from backend.battle.router import router as battle_router
 app.include_router(battle_router)
@@ -18,7 +18,7 @@ Both POSTs return `BattleResponse` (`schemas.py`). Key fields for the UI:
 - `status`: `"approved"` | `"blocked"`; `blocker_reason` when blocked; `issues[]` = `{code, step_id, severity, reason, source}`.
 - `attempts[]`: initial and revision plans with their issues, so the UI can show what was rejected and why.
 - `live_script`: **only when approved**. Labeled `Player-triggered`. Each `events[i]` has `label` (the step's visible trigger), `callout`, `marker_ids`, `consumes`, `remaining`. Tapping step N shows event N+1's callout from this array; no request is made.
-- `plan_version` echoes the request's `plan_version`. Siva increments it on any marker/army/hero change and drops responses whose version is stale.
+- `plan_version` echoes the request's `plan_version`. Sherwin increments it on any marker/army/hero change and drops responses whose version is stale.
 - `timing`: `total_ms, tactician_ms, critic_ms, revision_ms, model_calls`.
 
 Examples (same inputs used by tests): `fixtures/request_plan.json`, `request_review_queen_unavailable.json`,

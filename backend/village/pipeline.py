@@ -70,7 +70,7 @@ def _replannable(blocked_targets: set[str], proposal: Schedule) -> set[str]:
 
 
 def to_shared_review(result: PlanResult) -> dict:
-    """Shape of backend.contracts.VillageReview (Siva's shared contract)."""
+    """Shape of backend.contracts.VillageReview (Sherwin's shared contract)."""
     sched = result.schedule or result.revision or result.proposal
     rev = result.revision_review or result.review
 

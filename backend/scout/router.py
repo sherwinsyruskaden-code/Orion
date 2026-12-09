@@ -1,4 +1,4 @@
-"""FastAPI routes for the Scout. Siva registers this router in the app:
+"""FastAPI routes for the Scout. Sherwin registers this router in the app:
 
     from backend.scout.router import router as scout_router
     app.include_router(scout_router)

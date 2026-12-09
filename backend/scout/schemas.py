@@ -1,6 +1,6 @@
 """Scout request/response contracts (Pydantic v2).
 
-These are Scout-local until Siva publishes the shared schemas; field names are kept
+These are Scout-local until Sherwin publishes the shared schemas; field names are kept
 plain so they can be moved into the shared module without changes.
 """
 from __future__ import annotations

@@ -1,4 +1,4 @@
-"""FastAPI routes for the Village Planner. Siva registers this router in the app:
+"""FastAPI routes for the Village Planner. Sherwin registers this router in the app:
 
     from backend.village.router import router as village_router
     app.include_router(village_router)

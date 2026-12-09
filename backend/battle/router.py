@@ -1,4 +1,4 @@
-"""FastAPI router for the Battle workflow. Siva registers it:
+"""FastAPI router for the Battle workflow. Sherwin registers it:
 
     from backend.battle.router import router as battle_router
     app.include_router(battle_router)

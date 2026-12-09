@@ -393,7 +393,7 @@ def test_examples_inputs_validate():
     assert PlayerState.model_validate(load("player_state.json")).is_sample_data is True
 
 
-# ------------------------------------------------------------------ adapter to Siva's shared contracts
+# ------------------------------------------------------------------ adapter to Sherwin's shared contracts
 
 
 def test_adapter_maps_to_shared_battle_review():
